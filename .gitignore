@@ -1,0 +1,33 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+.next/
+/out/
+next-env.d.ts
+
+# env files
+.env*
+
+# local databases & logs (SQLite 数据库内存放 API Key，禁止提交)
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.db-journal
+*.log
+/data/*.db
+/data/*.db-*
+/data/*.sqlite
+/data/*.sqlite-*
+
+# local tooling / build cache
+.workbuddy/
+*.tsbuildinfo
+.vercel
+.DS_Store
+*.pem
+npm-debug.log*
